@@ -1,0 +1,19 @@
+{
+  "name": "cliprelay-langchain-js",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env demo.ts",
+    "test": "node --test contract.test.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@langchain/core": "1.5.2",
+    "@langchain/openai": "1.8.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "5.9.3"
+  }
+}

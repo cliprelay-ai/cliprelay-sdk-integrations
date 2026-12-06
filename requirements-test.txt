@@ -1,0 +1,6 @@
+-r langchain-python/requirements.txt
+-r litellm/requirements.txt
+-r openai-agents-sdk/requirements.txt
+pytest==9.2.0
+pytest-socket==0.8.1
+httpx2==2.18.0
